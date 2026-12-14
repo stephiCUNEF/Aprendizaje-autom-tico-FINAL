@@ -26,6 +26,7 @@ Eliminamos las variables que presentan riesgo de fuga de información y dividimo
 - DummyClassifier (modelo de referencia).
 - Regresión logística (sin pesos, con pesos de clase y con SMOTE).
 - Naive Bayes gaussiano.
+- models: modelos entrenados.
 - Árbol de decisión.
 - Random Forest.
 - XGBoost.
