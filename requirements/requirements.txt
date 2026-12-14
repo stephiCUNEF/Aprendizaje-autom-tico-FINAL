@@ -1,0 +1,24 @@
+Notebook 1:
+pandas
+numpy
+matplotlib.pyplot
+seaborn
+
+Notebook 2:
+pandas
+numpy
+
+Notebook 3: 
+pickle
+numpy 
+pandas 
+matplotlib.pyplot
+xgboost
+scikit-learn 
+imbalanced-learn 
+
+Notebook 4: 
+NumPy 
+Pandas 
+Matplotlib 
+Scikit-learn
